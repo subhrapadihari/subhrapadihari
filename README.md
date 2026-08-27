@@ -3,86 +3,66 @@
 ### ☕ Java Backend Developer | MCA 2025
 
 <p align="center">
-  <a href="https://github.com/subhrapadihari">
-    <img src="https://img.shields.io/badge/GitHub-subhrapadihari-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/subhrapadihari">
-    <img src="https://img.shields.io/badge/LinkedIn-Subhra%20Padihari-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:subhrapadihari600@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
+  <b>Java • Spring Boot • Spring Security • REST APIs • JPA • Hibernate • MySQL</b>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Subhra Padihari**, an **MCA graduate (2025)** focused on building my career in **Java Backend Development**.
+I'm an MCA graduate passionate about **Java Backend Development** and building practical applications using Java and Spring technologies.
 
-I enjoy building practical applications using Java, Spring Boot, REST APIs, databases, and related backend technologies.
-
-* ☕ Java
-* 🌱 Spring Boot
+* ☕ Core Java & Advanced Java
+* 🌱 Spring Boot & Spring MVC
 * 🔐 Spring Security
-* 🌐 REST APIs
+* 🌐 REST API Development
 * 🗄️ MySQL & Oracle
+* 🧩 Spring Data JPA & Hibernate
+* 🔄 Microservices
 * 🧪 Postman
 * 🔧 Git & GitHub
-* 📍 Hyderabad, Telangana, India
+
+📍 Hyderabad, Telangana, India
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Tech Stack
 
-### Backend
+**Languages**
 
-**Java | Spring Core | Spring Boot | Spring MVC | Spring Security | Spring Data JPA | Hibernate**
+Java • SQL • JavaScript
 
-### API & Web
+**Backend**
 
-**REST APIs | Servlets | JSP | Jakarta EE**
+Spring • Spring Boot • Spring MVC • Spring Security • Hibernate • JPA
 
-### Database
+**Web**
 
-**MySQL | Oracle | SQL | PL/SQL**
+HTML • CSS • JavaScript • JSP • Servlets • Jakarta EE
 
-### Frontend
+**Database**
 
-**HTML | CSS | JavaScript | React**
+MySQL • Oracle • SQL • PL/SQL
 
-### Tools
+**Tools**
 
-**Git | GitHub | Postman | Eclipse | VS Code**
-
----
-
-## 🚀 Projects
-
-### 🐞 Software Bug Tracking System
-
-A backend application for managing software bugs and tracking their lifecycle.
-
-**Tech Stack:**
-`Java` `Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `MySQL` `REST API`
+Git • GitHub • Postman • Eclipse • VS Code
 
 ---
+
+## 🚀 Featured Projects
 
 ### ⭐ Product Review Management System
 
-A REST API application for managing products and customer reviews.
+REST API application for managing products and customer reviews.
 
-**Tech Stack:**
-`Java` `Spring Boot` `Spring Data JPA` `Hibernate` `MySQL` `REST API` `Postman`
-
----
+**Java • Spring Boot • Spring Data JPA • Hibernate • MySQL • REST API**
 
 ### 📦 Product Inventory Portal
 
-A web application for managing products, inventory, prices, and quantities.
+Web application for managing products, inventory, prices, and quantities.
 
-**Tech Stack:**
-`Java` `Spring Boot` `Spring MVC` `JSP` `JPA` `MySQL`
+**Java • Spring Boot • Spring MVC • JSP • JPA • MySQL**
 
 ---
 
@@ -95,9 +75,9 @@ Spring Boot
   ↓
 Spring Security
   ↓
-Spring Data JPA + Hibernate
+Spring Data JPA
   ↓
-REST API Development
+REST APIs
   ↓
 Microservices
   ↓
@@ -110,55 +90,39 @@ API Gateway
 
 ## 🎓 Education
 
-### Master of Computer Applications (MCA)
-
-**Bhadrak Autonomous College**
+**Master of Computer Applications (MCA)**
+Bhadrak Autonomous College
 2023 – 2025
 
-### Bachelor of Science (B.Sc.)
-
-**Fakir Mohan University**
+**Bachelor of Science (B.Sc.)**
+Fakir Mohan University
 2020 – 2023
 
 ---
 
 ## 🎯 Career Goal
 
-I am looking for an opportunity where I can:
-
-* 💻 Apply my Java backend development skills
-* 🚀 Work on real-world applications
-* 🤝 Contribute to a development team
-* 📚 Learn from experienced developers
-* 🌱 Grow as a Java Backend Developer
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=subhrapadihari&show_icons=true&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhrapadihari&layout=compact&hide_border=true" width="40%" />
-</p>
+Looking for an opportunity to start my career as a **Java Backend Developer**, contribute to real-world applications, and continue growing my backend development skills.
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="center">
-  <a href="mailto:subhrapadihari600@gmail.com">📧 Email</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/subhrapadihari">💼 LinkedIn</a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/subhrapadihari">🐙 GitHub</a>
-</p>
+📧 **Email:** [subhrapadihari600@gmail.com](mailto:subhrapadihari600@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/subhrapadihari](https://www.linkedin.com/in/subhrapadihari)
+
+🐙 **GitHub:** [github.com/subhrapadihari](https://github.com/subhrapadihari)
 
 ---
 
 <p align="center">
-  <b>☕ Java • 🚀 Spring Boot • 🌐 REST APIs • 🗄️ SQL</b>
+  ☕ <b>Java</b> &nbsp; | &nbsp;
+  🚀 <b>Spring Boot</b> &nbsp; | &nbsp;
+  🌐 <b>REST APIs</b> &nbsp; | &nbsp;
+  🗄️ <b>SQL</b>
 </p>
 
 <p align="center">
-  <i>Build • Learn • Improve</i>
+  <i>Learn • Build • Grow 🚀</i>
 </p>
